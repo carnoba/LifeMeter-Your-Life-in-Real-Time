@@ -4,7 +4,7 @@
 [![Minimalist](https://img.shields.io/badge/Design-Minimalist-black?style=for-the-badge)](https://github.com/carnoba/LifeMeter-Your-Life-in-Real-Time)
 [![Status](https://img.shields.io/badge/Status-Complete-brightgreen?style=for-the-badge)](https://github.com/carnoba/LifeMeter-Your-Life-in-Real-Time)
 
-**LifeMeter** is a modern, interactive web application that provides a powerful visualization of time. Philosophically and practically, it helps users understand the passage of their lives in real-time, encouraging a focus on productivity, mindfulness, and the value of every second.
+**LifeMeter** is a modern, interactive web application that provides a real-time visualization of time. Philosophically and practically, it helps users understand the passage of their lives in real-time, encouraging a focus on productivity, mindfulness, and the value of every second.
 
 ## 🌟 Concept & Philosophy
 
